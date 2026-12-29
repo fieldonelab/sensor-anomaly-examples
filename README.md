@@ -66,6 +66,11 @@ det.score(X[labels[:, 0] == 3]).mean() / det.score(normal[300:]).mean()   # 열�
 - 사이클 단위 분류이며 연속 스트림의 실시간 이상 탐지(드리프트 대응, 지연 평가)는 다루지 않습니다.
 - 임계값은 학습 정상의 99 % 분위수 하나입니다. 운영용 경보 설계가 아닙니다.
 
+## 자료 출처 표시 (CC BY 4.0)
+
+- 원자료: N. Helwig, E. Pignanelli, A. Schütze (ZeMA gGmbH), 「Condition monitoring of hydraulic systems」, UCI Machine Learning Repository, DOI [10.24432/C5CW21](https://doi.org/10.24432/C5CW21), 라이선스 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **변경 사항**: 원자료 전체를 이 저장소에 넣지 않았고, 필드원랩이 센서별 사이클 요약(평균·표준편차·최솟값·최댓값)을 계산한 파생 표 `data/hydraulic_features.csv` 와 그로부터 그린 그림을 제공합니다. 원저작자가 이 결과를 보증하지 않습니다.
+
 ## 라이선스
 
 코드 [MIT](LICENSE). 그림·문서·파생 특징표는 [CC BY 4.0](LICENSE-CC-BY-4.0.md), **원자료 출처 「Helwig, Pignanelli, Schütze (ZeMA gGmbH), UCI, CC BY 4.0」** 과 「필드원랩 (Field One Lab)」을 함께 밝힙니다.
