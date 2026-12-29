@@ -1,8 +1,19 @@
 # sensor-anomaly-examples (`sensanom`)
 
+[![test](https://github.com/fieldonelab/sensor-anomaly-examples/actions/workflows/test.yml/badge.svg)](https://github.com/fieldonelab/sensor-anomaly-examples/actions/workflows/test.yml)
+[![license: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+
 다변량 센서 시계열(유압 시험대, 센서 17 종)에서 **부품 열화를 정상 자료만으로 찾아내는** 비지도 이상 탐지 예제입니다. 검출기 3 종을 NumPy 로 직접 구현하고(마할라노비스·PCA T²/SPE·강건 z) Isolation Forest 와 비교했습니다. **어디서 되고 어디서 안 되는지**를 숫자와 그림으로 남긴 것이 핵심입니다.
 
 > 필드원랩이 직접 만든 **견본**입니다. 자료는 공개 자료(UCI, CC BY 4.0, ZeMA gGmbH)이며 고객 자료가 아닙니다. 출처와 라이선스: [docs/benchmark.md](docs/benchmark.md).
+
+**3줄로 재현**
+
+```sh
+pip install -e ".[dev]"
+pytest -q --cov=sensanom   # 시험 + 커버리지
+python scripts/run_eval.py
+```
 
 ![부품별 AUROC](figures/01_auroc_by_component.png)
 

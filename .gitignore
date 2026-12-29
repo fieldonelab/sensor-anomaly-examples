@@ -4,3 +4,5 @@ __pycache__/
 .pytest_cache/
 work/
 work/
+.coverage
+coverage.xml
