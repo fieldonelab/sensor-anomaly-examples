@@ -1,0 +1,20 @@
+[project]
+name = "sensanom"
+version = "0.1.0"
+description = "다변량 센서 시계열의 이상 탐지 예제(공개 유압 시험대 자료, CC BY 4.0) — 필드원랩"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "matplotlib>=3.8"]
+license = { text = "MIT" }
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "scikit-learn>=1.4"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["sensanom"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
